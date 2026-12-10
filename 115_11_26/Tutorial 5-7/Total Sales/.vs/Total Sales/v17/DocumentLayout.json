@@ -3,11 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\m303\\Desktop\\115_1_C_Sharp\\115_11_26\\Tutorial 5-7\\Total Sales\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C100FE3F-9F32-4F54-8AB8-E286F767B2CD}|Total Sales\\Total Sales.csproj|C:\\Users\\m303\\Desktop\\115_1_C_Sharp\\115_11_26\\Tutorial 5-7\\Total Sales\\total sales\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C100FE3F-9F32-4F54-8AB8-E286F767B2CD}|Total Sales\\Total Sales.csproj|c:\\users\\m303\\desktop\\115_1_c_sharp\\115_11_26\\tutorial 5-7\\total sales\\total sales\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C100FE3F-9F32-4F54-8AB8-E286F767B2CD}|Total Sales\\Total Sales.csproj|solutionrelative:total sales\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C100FE3F-9F32-4F54-8AB8-E286F767B2CD}|Total Sales\\Total Sales.csproj|c:\\users\\m303\\desktop\\115_1_c_sharp\\115_11_26\\tutorial 5-7\\total sales\\total sales\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{C100FE3F-9F32-4F54-8AB8-E286F767B2CD}|Total Sales\\Total Sales.csproj|C:\\Users\\m303\\Desktop\\115_1_C_Sharp\\115_11_26\\Tutorial 5-7\\Total Sales\\total sales\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{C100FE3F-9F32-4F54-8AB8-E286F767B2CD}|Total Sales\\Total Sales.csproj|solutionrelative:total sales\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
@@ -22,12 +22,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
