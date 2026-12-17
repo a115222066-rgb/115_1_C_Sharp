@@ -17,6 +17,7 @@
             {
                 components.Dispose();
             }
+
             base.Dispose(disposing);
         }
 
@@ -43,33 +44,37 @@
             // 
             // cardListBox
             // 
+            this.cardListBox.Font = new System.Drawing.Font("Microsoft JhengHei UI", 18F);
             this.cardListBox.FormattingEnabled = true;
+            this.cardListBox.ItemHeight = 46;
             this.cardListBox.Items.AddRange(new object[] {
-            "Ace of Spades",
-            "10 of Hearts",
-            "King of Clubs"});
-            this.cardListBox.Location = new System.Drawing.Point(114, 155);
+            "黑桃 A",
+            "紅心 10",
+            "梅花 K"});
+            this.cardListBox.Location = new System.Drawing.Point(25, 220);
             this.cardListBox.Name = "cardListBox";
-            this.cardListBox.Size = new System.Drawing.Size(85, 56);
-            this.cardListBox.TabIndex = 3;
+            this.cardListBox.Size = new System.Drawing.Size(180, 50);
+            this.cardListBox.TabIndex = 0;
             // 
             // showCardButton
             // 
-            this.showCardButton.Location = new System.Drawing.Point(78, 217);
+            this.showCardButton.Font = new System.Drawing.Font("Microsoft JhengHei UI", 18F);
+            this.showCardButton.Location = new System.Drawing.Point(225, 220);
             this.showCardButton.Name = "showCardButton";
-            this.showCardButton.Size = new System.Drawing.Size(75, 23);
-            this.showCardButton.TabIndex = 4;
-            this.showCardButton.Text = "Show Card";
+            this.showCardButton.Size = new System.Drawing.Size(105, 50);
+            this.showCardButton.TabIndex = 1;
+            this.showCardButton.Text = "顯示";
             this.showCardButton.UseVisualStyleBackColor = true;
             this.showCardButton.Click += new System.EventHandler(this.showCardButton_Click);
             // 
             // exitButton
             // 
-            this.exitButton.Location = new System.Drawing.Point(159, 217);
+            this.exitButton.Font = new System.Drawing.Font("Microsoft JhengHei UI", 18F);
+            this.exitButton.Location = new System.Drawing.Point(345, 220);
             this.exitButton.Name = "exitButton";
-            this.exitButton.Size = new System.Drawing.Size(75, 23);
-            this.exitButton.TabIndex = 5;
-            this.exitButton.Text = "Exit";
+            this.exitButton.Size = new System.Drawing.Size(155, 50);
+            this.exitButton.TabIndex = 2;
+            this.exitButton.Text = "離開";
             this.exitButton.UseVisualStyleBackColor = true;
             this.exitButton.Click += new System.EventHandler(this.exitButton_Click);
             // 
@@ -79,55 +84,60 @@
             this.cardPanel.Controls.Add(this.kingClubsPictureBox);
             this.cardPanel.Controls.Add(this.tenHeartsPictureBox);
             this.cardPanel.Controls.Add(this.aceSpadesPictureBox);
-            this.cardPanel.Location = new System.Drawing.Point(14, 12);
+            this.cardPanel.Font = new System.Drawing.Font("Microsoft JhengHei UI", 18F);
+            this.cardPanel.Location = new System.Drawing.Point(15, 15);
             this.cardPanel.Name = "cardPanel";
-            this.cardPanel.Size = new System.Drawing.Size(285, 135);
-            this.cardPanel.TabIndex = 7;
+            this.cardPanel.Size = new System.Drawing.Size(405, 185);
+            this.cardPanel.TabIndex = 3;
             // 
             // kingClubsPictureBox
             // 
             this.kingClubsPictureBox.Image = global::Cards.Properties.Resources.King_Clubs;
-            this.kingClubsPictureBox.Location = new System.Drawing.Point(189, 8);
+            this.kingClubsPictureBox.Location = new System.Drawing.Point(278, 10);
             this.kingClubsPictureBox.Name = "kingClubsPictureBox";
-            this.kingClubsPictureBox.Size = new System.Drawing.Size(85, 115);
+            this.kingClubsPictureBox.Size = new System.Drawing.Size(120, 160);
             this.kingClubsPictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.kingClubsPictureBox.TabIndex = 5;
+            this.kingClubsPictureBox.TabIndex = 2;
             this.kingClubsPictureBox.TabStop = false;
             this.kingClubsPictureBox.Visible = false;
             // 
             // tenHeartsPictureBox
             // 
             this.tenHeartsPictureBox.Image = global::Cards.Properties.Resources._10_Hearts;
-            this.tenHeartsPictureBox.Location = new System.Drawing.Point(98, 8);
+            this.tenHeartsPictureBox.Location = new System.Drawing.Point(142, 10);
             this.tenHeartsPictureBox.Name = "tenHeartsPictureBox";
-            this.tenHeartsPictureBox.Size = new System.Drawing.Size(85, 115);
+            this.tenHeartsPictureBox.Size = new System.Drawing.Size(120, 160);
             this.tenHeartsPictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.tenHeartsPictureBox.TabIndex = 4;
+            this.tenHeartsPictureBox.TabIndex = 1;
             this.tenHeartsPictureBox.TabStop = false;
             this.tenHeartsPictureBox.Visible = false;
             // 
             // aceSpadesPictureBox
             // 
             this.aceSpadesPictureBox.Image = global::Cards.Properties.Resources.Ace_Spades;
-            this.aceSpadesPictureBox.Location = new System.Drawing.Point(7, 8);
+            this.aceSpadesPictureBox.Location = new System.Drawing.Point(10, 10);
             this.aceSpadesPictureBox.Name = "aceSpadesPictureBox";
-            this.aceSpadesPictureBox.Size = new System.Drawing.Size(85, 115);
+            this.aceSpadesPictureBox.Size = new System.Drawing.Size(120, 160);
             this.aceSpadesPictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.aceSpadesPictureBox.TabIndex = 3;
+            this.aceSpadesPictureBox.TabIndex = 0;
             this.aceSpadesPictureBox.TabStop = false;
             this.aceSpadesPictureBox.Visible = false;
             // 
             // Form1
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(21F, 46F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(313, 248);
+            this.ClientSize = new System.Drawing.Size(538, 335);
             this.Controls.Add(this.cardPanel);
             this.Controls.Add(this.exitButton);
             this.Controls.Add(this.showCardButton);
             this.Controls.Add(this.cardListBox);
+            this.Font = new System.Drawing.Font("Microsoft JhengHei UI", 18F);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
             this.Name = "Form1";
-            this.Text = "Cards";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "撲克牌";
             this.cardPanel.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.kingClubsPictureBox)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.tenHeartsPictureBox)).EndInit();
