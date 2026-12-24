@@ -1,0 +1,5 @@
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_24\Tutorial 7-2\Test Average\Test Average\obj\x86\Debug\Test Average.csproj.AssemblyReference.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_24\Tutorial 7-2\Test Average\Test Average\obj\x86\Debug\Test_Average.Form1.resources
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_24\Tutorial 7-2\Test Average\Test Average\obj\x86\Debug\Test_Average.Properties.Resources.resources
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_24\Tutorial 7-2\Test Average\Test Average\obj\x86\Debug\Test Average.csproj.GenerateResource.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_24\Tutorial 7-2\Test Average\Test Average\obj\x86\Debug\Test Average.csproj.CoreCompileInputs.cache
